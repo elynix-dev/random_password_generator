@@ -22,6 +22,3 @@ A Python program that generates strong, random passwords based on user choices.
    ```bash
    python "Random Password Generator.py"
    
-4. Run the program:
-```bash
-python "Random Password Generator.py"
