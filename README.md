@@ -1,7 +1,4 @@
-# random_password_generator - Oasis Infobyte
-A Random Password Generator developed in Python.
-
-# Random Password Generator - Oasis Infobyte Task 3
+# Random Password Generator - Oasis Infobyte Project 3
 
 A Python program that generates strong, random passwords based on user choices.
 
